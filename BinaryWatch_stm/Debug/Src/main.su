@@ -1,0 +1,10 @@
+../Src/main.c:51:20:NVIC_EnableIRQ	16	static
+../Src/main.c:59:6:SystemInit	4	static
+../Src/main.c:69:17:time_to_leds	24	static
+../Src/main.c:80:13:display_update	16	static
+../Src/main.c:87:13:gpio_init	4	static
+../Src/main.c:96:13:exti_init	8	static
+../Src/main.c:104:13:systick_init	4	static
+../Src/main.c:114:6:SysTick_Handler	8	static
+../Src/main.c:130:6:EXTI15_10_IRQHandler	16	static
+../Src/main.c:150:5:main	8	static,ignoring_inline_asm
